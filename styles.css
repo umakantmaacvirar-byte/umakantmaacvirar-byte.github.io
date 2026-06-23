@@ -1,0 +1,202 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+	padding: 0px;
+	margin: 0px;
+    font-family: 'Open Sans', sans-serif;
+}
+img{
+	display: block;
+}
+section{
+	width: 984px;
+    height: auto; 
+    overflow: auto;
+	padding-left: 20px;
+	padding-right: 20px;
+	padding-top: 50px;
+	padding-bottom: 50px;
+    margin-left: auto;
+    margin-right: auto;
+}
+h1, h2, h3{
+    font-family: 'Montserrat', sans-serif;
+}
+h1{
+    font-weight: 900;
+    color: #FFFFFF;
+    font-size: 36pt;
+    margin-top: 0px;
+    padding-right: 50px;
+}
+h3{
+    font-weight: 400;
+    text-align: center;
+    margin: 0px;
+}
+p{
+	color: #212529;
+    font-size: 12pt;
+    line-height: 24px;
+}
+hr{
+	border-top: 2px solid #FFFFFF;
+    clear: both;
+}
+.row{
+	width: 100%;
+	height: auto;
+	overflow: auto;
+	clear: both;
+}
+header{
+    background-image: url("images/main-banner.png");
+	background-repeat: no-repeat;
+    background-color: #000000;
+    background-position: top;
+	width: 984px;
+	height: auto;
+	overflow: auto;
+	padding-top: 30px;
+	padding-left: 20px;
+	padding-right: 20px;
+	margin: auto;
+}
+header p{
+	color: white;
+	font-size: 12px;
+	line-height: 16px;
+}
+.headerC1{
+    width: 220px;
+    float: left;
+}
+.headerC2{
+    width: 220px;
+    float: left;
+}
+.headerC3{
+    width: 220px;
+    float: left;
+}
+.headerC4{
+    float: right;
+	width: 300px;
+    padding-top: 15px;
+}
+.whiteButton{
+	padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left:  12px;
+    padding-right: 12px;
+	border-radius: 5px;
+	background-color: #FFFFFF;
+	border: none;
+	font-weight: 600;
+	cursor: pointer;
+}
+.orangeButton{
+	margin-left: 10px;
+	padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left:  12px;
+    padding-right: 12px;
+	border-radius: 5px;
+	background-color: #FF3514;
+	border: none;
+	font-weight: 600;
+	color: #FFFFFF;
+	cursor: pointer;
+}
+.logo{
+    width: 260px;
+    vertical-align: middle;
+    display: inline-block;
+}
+.nav{
+    width: calc(100% - 280px);
+    display: inline-block;
+    text-align: right;
+    vertical-align: top;
+    margin-top: 15px;  
+}
+.nav ul{
+    padding: 0px;
+    margin: 0px;
+}
+.nav ul li{
+	display: inline-block;
+	list-style-type: none;
+	padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.nav ul li a{
+	text-decoration: none;
+    padding: 10px;
+	color: #FFFFFF;
+}
+.nav ul li a:hover{
+	background-color: blue;
+    border-bottom: 2px solid #ff3514;
+}
+.bannerText{
+	float: right;
+    height: 297px;
+}
+.textArea{
+	width: 536px;
+	height: auto;
+    overflow: auto;
+	margin-right: 20px;
+    float: left;
+}
+.offerArea{
+	width: 427px;
+    height: auto;
+    overflow: auto;
+    float: left;
+    padding-top: 40px;
+}
+.offerAreaRow{
+	width: 100%;
+	height: auto;
+	overflow: auto;
+    clear: both;
+    margin-bottom: 30px;
+}
+.offerAreaRowC1{
+    width: 199px;
+	height: auto;
+	overflow: auto;
+    float: left;
+    margin-right: 20px;
+    border-width: 2px;
+	border-style: solid; 
+	border-color: #D3D3D3;
+    padding-top: 20px; 
+	padding-bottom: 20px;
+}
+.offerAreaRowC2{
+	width: 199px;
+	height: auto;
+	overflow: auto;
+	float: left;
+    border-width: 2px;
+	border-style: solid; 
+	border-color: #D3D3D3;
+    padding-top: 20px; 
+	padding-bottom: 20px;
+}
+.imageCenter{
+	margin-left: auto;
+    margin-right: auto;
+	margin-bottom: 10px;
+}
+.offerArea p{
+	font-size: 11px;
+    text-align: center;
+    line-height: 16px;
+	margin-top: 10px;
+}
